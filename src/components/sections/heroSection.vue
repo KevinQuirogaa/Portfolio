@@ -3,7 +3,7 @@
     <div class="container heroContent">
       <div class="heroText">
         <p class="greeting">Hola, soy <em>{{ profile.firstName }} {{ profile.lastName }}</em></p>
-        <h1>Desarrollador <em>Backend</em> con proyección <em>Fullstack</em></h1>
+        <h1>Desarrollador <em>Backend</em> y <em>Fullstack</em></h1>
         <p class="intro">{{ profile.intro }}</p>
         <div class="actions">
           <a class="button primary" href="#projects"><BaseIcon name="rocket" />Ver mis proyectos <span aria-hidden="true">→</span></a>

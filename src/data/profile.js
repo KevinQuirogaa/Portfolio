@@ -1,9 +1,9 @@
 export const profile = {
   firstName: 'Kevin',
   lastName: 'Gómez',
-  role: 'Backend Developer',
+  role: 'Backend y Fullstack',
   intro:
-    'Construyo APIs RESTful escalables y con buenas prácticas, e integro bases de datos relacionales. Mi fuerte es el backend y sigo aprendiendo frontend para convertirme en fullstack y crear soluciones completas.',
+    'Construyo APIs RESTful escalables y con buenas prácticas, e integro bases de datos relacionales. Mi fuerte es el backend y también desarrollo interfaces web para crear soluciones completas.',
   strengths: [
     { label: 'APIs con acceso por roles', icon: 'api' },
     { label: 'Procesos ETL', icon: 'dataFlow' },

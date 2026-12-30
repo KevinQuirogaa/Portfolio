@@ -3,7 +3,7 @@
     <div class="photo"><img :src="profilePhoto" :alt="'Foto de ' + profile.firstName + ' ' + profile.lastName" width="600" height="600"></div>
     <div class="story">
       <h2><BaseIcon name="user" />Sobre mí</h2>
-      <p>Soy desarrollador de software con experiencia en <strong>backend</strong>. Trabajo con Go, C# y PHP, y aplico Clean Architecture, principios SOLID y pruebas unitarias para que el código sea claro y fácil de mantener. También he desarrollado procesos ETL e interfaces web con JavaScript y Tailwind CSS. Me gusta entender bien el problema antes de programar la solución.</p>
+      <p>Soy desarrollador de software con experiencia en <strong>backend</strong> y proyectos <strong>fullstack</strong>. Trabajo con Go, C# y PHP, y aplico Clean Architecture, principios SOLID y pruebas unitarias para que el código sea claro y fácil de mantener. También he desarrollado procesos ETL e interfaces web con JavaScript y Tailwind CSS. Me gusta entender bien el problema antes de programar la solución.</p>
       <ul class="strengths">
         <li v-for="strength in profile.strengths" :key="strength.label"><BaseIcon :name="strength.icon" />{{ strength.label }}</li>
       </ul>
@@ -15,7 +15,7 @@
       <div class="social">
         <a :href="contact.github" target="_blank" rel="noopener" aria-label="GitHub"><BaseIcon name="github" /></a>
         <a :href="contact.linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><BaseIcon name="linkedin" /></a>
-        <a :href="cvFile" download="KevinGomezCV.pdf" title="Descargar CV" aria-label="Descargar CV"><BaseIcon name="fileDownload" /></a>
+        <a :href="cvFile" download="Kevin-Gomez-Desarrollador-Backend-Fullstack.pdf" title="Descargar CV" aria-label="Descargar CV"><BaseIcon name="fileDownload" /></a>
       </div>
     </address>
   </section>
@@ -23,7 +23,7 @@
 
 <script setup>
 import BaseIcon from '@/components/ui/baseIcon.vue'
-import cvFile from '@/assets/documents/kevinGomezCv.pdf'
+import cvFile from '@/assets/documents/Kevin-Gomez-Desarrollador-Backend-Fullstack.pdf'
 import profilePhoto from '@/assets/images/profilePhoto.jpg'
 import { contact, profile } from '@/data/profile'
 </script>
