@@ -15,7 +15,7 @@
       <div class="social">
         <a :href="contact.github" target="_blank" rel="noopener" aria-label="GitHub"><BaseIcon name="github" /></a>
         <a :href="contact.linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><BaseIcon name="linkedin" /></a>
-        <a :href="cvFile" download="Kevin-Gomez-Desarrollador-Backend-Fullstack.pdf" title="Descargar CV" aria-label="Descargar CV"><BaseIcon name="fileDownload" /></a>
+        <a :href="cvFile" download="Kevin-Gomez-Backend-Fullstack.pdf" title="Descargar CV" aria-label="Descargar CV"><BaseIcon name="fileDownload" /></a>
       </div>
     </address>
   </section>
@@ -23,7 +23,7 @@
 
 <script setup>
 import BaseIcon from '@/components/ui/baseIcon.vue'
-import cvFile from '@/assets/documents/Kevin-Gomez-Desarrollador-Backend-Fullstack.pdf'
+import cvFile from '@/assets/documents/Kevin-Gomez-Backend-Fullstack.pdf'
 import profilePhoto from '@/assets/images/profilePhoto.jpg'
 import { contact, profile } from '@/data/profile'
 </script>
