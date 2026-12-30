@@ -1,34 +1,26 @@
 <template>
-   <div class="max-w-3xl mx-auto">
-      <AboutMe />
-
-      <div class="mb-12">
-         <WorkExperience />
-      </div>
-
-      <div class="mb-12">
-         <ProjectCode />
-      </div>
-      
-      <div class="mb-12">
-         <EducationMe />
-      </div>
-
-      <div class="mb-12">
-         <SkillMe />
-      </div>
-
-   </div>
+  <a class="skipLink" href="#content">Ir al contenido</a>
+  <NavBar />
+  <main id="content">
+    <HeroSection />
+    <AboutSection />
+    <SkillsSection />
+    <ExperienceSection />
+    <EducationSection />
+    <ProjectsSection />
+    <ContactSection />
+  </main>
+  <FooterBar />
 </template>
 
 <script setup>
-import AboutMe from './views/AboutMe.vue'
-import WorkExperience from './views/WorkExperience.vue'
-import EducationMe from './views/EducationMe.vue'
-import ProjectCode from './views/ProjectCode.vue'
-import SkillMe from './views/SkillMe.vue'
+import NavBar from '@/components/layout/navBar.vue'
+import FooterBar from '@/components/layout/footerBar.vue'
+import HeroSection from '@/components/sections/heroSection.vue'
+import AboutSection from '@/components/sections/aboutSection.vue'
+import SkillsSection from '@/components/sections/skillsSection.vue'
+import ExperienceSection from '@/components/sections/experienceSection.vue'
+import EducationSection from '@/components/sections/educationSection.vue'
+import ProjectsSection from '@/components/sections/projectsSection.vue'
+import ContactSection from '@/components/sections/contactSection.vue'
 </script>
-
-<style>
-
-</style>

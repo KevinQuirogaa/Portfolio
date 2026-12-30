@@ -1,0 +1,46 @@
+:root {
+  --radius: 14px;
+  --gutter: 40px;
+  --navHeight: 82px;
+}
+
+:root {
+  --background: #030814;
+  --surface: linear-gradient(145deg, #0e1a33, #0a1327);
+  --chip: #13233f;
+  --border: #182744;
+  --divider: #50627f;
+  --text: #f4f8ff;
+  --textMuted: #c3cee0;
+  --iconMuted: #b9c9e6;
+  --accent: #0a8dff;
+  --accentText: #4aa8ff;
+  --accentSoft: #7cc4ff;
+  --button: #0a74e0;
+  --bannerGlow: #0b3a82;
+  --heroBackground: linear-gradient(100deg, #030814 30%, #04122e);
+  color: var(--text);
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --background: #ffffff;
+  --surface: linear-gradient(145deg, #f7faff, #eaf2fd);
+  --chip: #e3edfb;
+  --border: #cbdaf0;
+  --divider: #a9bcd8;
+  --text: #0b1730;
+  --textMuted: #42526e;
+  --iconMuted: #4d6286;
+  --accent: #0a74e0;
+  --accentText: #0862c2;
+  --accentSoft: #4aa8ff;
+  --button: #0a6bd0;
+  --bannerGlow: #b5d6ff;
+  --heroBackground: linear-gradient(100deg, #ffffff 30%, #dfecfd);
+  color-scheme: light;
+}
+
+@media (max-width: 1080px) {
+  :root { --gutter: 20px; --navHeight: 68px; }
+}

@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="es" data-theme="dark">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="description" content="Kevin Gómez, desarrollador backend con proyección fullstack en Pereira, Colombia. Go, PostgreSQL y APIs.">
+    <meta name="theme-color" content="#030814">
     <link rel="icon" href="<%= BASE_URL %>favicon.ico">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <title>Mi Portafolio | Kevin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+    <title>Kevin Gómez | Backend Developer</title>
+    <script>
+      // Runs before the first paint so the page never flashes the wrong theme.
+      if (window.matchMedia('(prefers-color-scheme: light)').matches) document.documentElement.dataset.theme = 'light'
+    </script>
   </head>
-  <body class="bg-[#111827] text-white p-8">
-    <noscript>
-      <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
-    </noscript>
+  <body>
+    <noscript>Este portafolio necesita JavaScript para funcionar.</noscript>
     <div id="app"></div>
-    <!-- built files will be auto injected -->
   </body>
 </html>
