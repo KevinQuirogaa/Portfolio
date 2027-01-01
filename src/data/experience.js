@@ -14,7 +14,7 @@ export const jobs = [
       'Implementé el <strong>control de acceso por roles (RBAC)</strong> en los módulos administrativos y el enmascaramiento de datos sensibles.',
       'Construí <strong>procesos ETL</strong> que sincronizan usuarios, inscripciones y pruebas de selección entre PostgreSQL y Oracle.',
       'Desarrollé notificaciones por correo con <strong>arquitectura basada en eventos</strong>.',
-      'Escribí pruebas unitarias y de integración, con SonarQube y Bearer en CI/CD.',
+      'Escribí pruebas unitarias y de integración, con SonarQube.',
     ],
   },
   {

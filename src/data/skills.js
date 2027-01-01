@@ -6,7 +6,6 @@ import go from '@/assets/logos/go.svg'
 import html from '@/assets/logos/html.svg'
 import javascript from '@/assets/logos/javascript.svg'
 import laravel from '@/assets/logos/laravel.svg'
-import mysql from '@/assets/logos/mysql.svg'
 import oracle from '@/assets/logos/oracle.svg'
 import php from '@/assets/logos/php.svg'
 import postgresql from '@/assets/logos/postgresql.svg'
@@ -41,7 +40,6 @@ export const skills = [
   { name: 'PostgreSQL', label: 'Base de datos', group: 'database', logo: postgresql },
   { name: 'Oracle', label: 'Base de datos', group: 'database', logo: oracle },
   { name: 'SQL Server', label: 'Base de datos', group: 'database', logo: sqlServer },
-  { name: 'MySQL', label: 'Base de datos', group: 'database', logo: mysql },
   { name: 'API REST', label: 'Servicios', group: 'practice', icon: 'api' },
   { name: 'Clean Architecture', label: 'Arquitectura', group: 'practice', icon: 'architecture' },
   { name: 'Principios SOLID', label: 'Diseño', group: 'practice', icon: 'principles' },
